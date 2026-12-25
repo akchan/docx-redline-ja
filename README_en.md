@@ -2,6 +2,14 @@
 
 Japanese version: [README.md](README.md)
 
+> [!IMPORTANT]
+> This repository is no longer developed. Its successor is
+> [docx-redline-axi](https://github.com/akchan/docx-redline-axi), which you can run with `uvx docx-redline-axi`.
+> The successor can also split, join, delete, and move paragraphs, and its
+> command line is different. It marks changes by word by default, and by
+> character in Japanese text. Add `--split cjk` to compare the Latin words and
+> numbers inside Japanese text character by character too.
+
 A skill that writes proofreading results for Japanese text into a Word document
 (.docx) as tracked changes.
 
